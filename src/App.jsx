@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import Icon from "./components/Icons";
+import Icon from "./components/icons";
 import "./App.css";
 
 const categories = [
