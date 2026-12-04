@@ -95,10 +95,25 @@ function Produtos() {
       <div
         className="category-carousel"
         ref={carouselRef}
-        onMouseEnter={() => (pausedRef.current = true)}
-        onMouseLeave={() => (pausedRef.current = false)}
-        onTouchStart={() => (pausedRef.current = true)}
-        onTouchEnd={() => (pausedRef.current = false)}
+                    onPointerEnter={(event) => {
+                if (event.pointerType === "mouse") {
+                  pausedRef.current = true;
+                }
+              }}
+              onPointerLeave={(event) => {
+                if (event.pointerType === "mouse") {
+                  pausedRef.current = false;
+                }
+              }}
+              onTouchStart={() => {
+                pausedRef.current = true;
+              }}
+              onTouchEnd={() => {
+                pausedRef.current = false;
+              }}
+              onTouchCancel={() => {
+                pausedRef.current = false;
+              }}
       >
         {[0, 1].map((copy) => (
           <div
