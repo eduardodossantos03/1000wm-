@@ -16,7 +16,7 @@ const icons = {
   chevron: <path d="m9 18 6-6-6-6" />
 };
 
-export default function Icon({
+export default function Icons({
   name,
   size = 22,
   strokeWidth = 2,

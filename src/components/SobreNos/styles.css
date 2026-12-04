@@ -1,0 +1,66 @@
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 85px;
+  align-items: center;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  display: block;
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.experience-card {
+  position: absolute;
+  right: -25px;
+  bottom: 30px;
+  background: var(--yellow);
+  color: var(--navy);
+  padding: 22px 30px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+}
+
+.experience-card strong {
+  font-size: 40px;
+  font-weight: 900;
+}
+
+.experience-card span {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.about-content h2, .section-heading h2,
+.contact-content h2 {
+  color: var(--navy);
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  margin: 18px 0;
+  letter-spacing: -1px;
+}
+
+.about-content p, .section-heading p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.text-link {
+  margin-top: 22px;
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  color: #9d7900;
+  font-weight: 800;
+}
