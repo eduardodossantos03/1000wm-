@@ -130,3 +130,18 @@
     height: 200px;
   }
 }
+
+
+/* CORREÇÃO DO LOOP INFINITO */
+
+.category-carousel {
+  scroll-behavior: auto !important;
+  scroll-snap-type: none !important;
+  overscroll-behavior-x: contain;
+  gap: 0;
+}
+
+.category-track {
+  width: max-content;
+  flex: 0 0 auto;
+}

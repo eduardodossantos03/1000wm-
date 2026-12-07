@@ -41,48 +41,49 @@ function Produtos() {
   const carouselRef = useRef(null);
   const pausedRef = useRef(false);
 
-  useEffect(() => {
-    const carousel = carouselRef.current;
 
-    if (!carousel) return;
+useEffect(() => {
+  const carousel = carouselRef.current;
+  if (!carousel) return;
 
-    let animationFrame;
-    let previousTime = 0;
+  let animationFrame;
+  let previousTime = 0;
 
-    const speed = 35;
+  const speed = 40; // Velocidade em pixels por segundo
 
-    function animate(time) {
-      if (!previousTime) previousTime = time;
+  function animate(time) {
+    if (!previousTime) previousTime = time;
 
-      const delta = Math.min((time - previousTime) / 1000, 0.05);
-      previousTime = time;
+    const delta = Math.min((time - previousTime) / 1000, 0.05);
+    previousTime = time;
 
-      if (!pausedRef.current) {
-        const firstTrack = carousel.querySelector(".category-track");
+    const firstTrack = carousel.querySelector(".category-track");
 
-        if (firstTrack) {
-          const loopPoint = firstTrack.offsetWidth;
+    if (firstTrack && !pausedRef.current) {
+      // Largura real do primeiro grupo, incluindo espaçamentos
+      const loopWidth = firstTrack.getBoundingClientRect().width;
 
-          if (loopPoint > 0) {
-            carousel.scrollLeft += speed * delta;
+      if (loopWidth > 0) {
+        const nextPosition = carousel.scrollLeft + speed * delta;
 
-            // Reinicia o movimento sem interromper o carrossel
-            if (carousel.scrollLeft >= loopPoint) {
-              carousel.scrollLeft = carousel.scrollLeft % loopPoint;
-            }
-          }
-        }
+        // Ao terminar o primeiro grupo, volta ao início
+        // preservando o deslocamento excedente
+        carousel.scrollLeft = nextPosition >= loopWidth
+          ? nextPosition % loopWidth
+          : nextPosition;
       }
-
-      animationFrame = requestAnimationFrame(animate);
     }
 
     animationFrame = requestAnimationFrame(animate);
+  }
 
-    return () => {
-      cancelAnimationFrame(animationFrame);
-    };
-  }, []);
+  animationFrame = requestAnimationFrame(animate);
+
+  return () => {
+    cancelAnimationFrame(animationFrame);
+  };
+}, []);
+
 
   return (
     <section className="categories section" id="categorias">
