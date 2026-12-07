@@ -43,12 +43,12 @@ function Produtos() {
 
   useEffect(() => {
     const carousel = carouselRef.current;
+
     if (!carousel) return;
 
     let animationFrame;
     let previousTime = 0;
 
-    // Velocidade da rolagem em pixels por segundo
     const speed = 35;
 
     function animate(time) {
@@ -58,13 +58,19 @@ function Produtos() {
       previousTime = time;
 
       if (!pausedRef.current) {
-        carousel.scrollLeft += speed * delta;
+        const firstTrack = carousel.querySelector(".category-track");
 
-        // Reinicia na segunda metade, sem interrupção visual
-        const loopPoint = carousel.scrollWidth / 2;
+        if (firstTrack) {
+          const loopPoint = firstTrack.offsetWidth;
 
-        if (carousel.scrollLeft >= loopPoint) {
-          carousel.scrollLeft -= loopPoint;
+          if (loopPoint > 0) {
+            carousel.scrollLeft += speed * delta;
+
+            // Reinicia o movimento sem interromper o carrossel
+            if (carousel.scrollLeft >= loopPoint) {
+              carousel.scrollLeft = carousel.scrollLeft % loopPoint;
+            }
+          }
         }
       }
 
@@ -73,13 +79,14 @@ function Produtos() {
 
     animationFrame = requestAnimationFrame(animate);
 
-    return () => cancelAnimationFrame(animationFrame);
+    return () => {
+      cancelAnimationFrame(animationFrame);
+    };
   }, []);
 
   return (
     <section className="categories section" id="categorias">
       <div className="container">
-
         <div className="section-heading">
           <span className="section-label">NOSSO PORTFÓLIO</span>
 
@@ -90,31 +97,30 @@ function Produtos() {
             máquinas e equipamentos para diferentes necessidades.
           </p>
         </div>
-
       </div>
 
       <div
         className="category-carousel"
         ref={carouselRef}
-                    onPointerEnter={(event) => {
-                if (event.pointerType === "mouse") {
-                  pausedRef.current = true;
-                }
-              }}
-              onPointerLeave={(event) => {
-                if (event.pointerType === "mouse") {
-                  pausedRef.current = false;
-                }
-              }}
-              onTouchStart={() => {
-                pausedRef.current = true;
-              }}
-              onTouchEnd={() => {
-                pausedRef.current = false;
-              }}
-              onTouchCancel={() => {
-                pausedRef.current = false;
-              }}
+        onPointerEnter={(event) => {
+          if (event.pointerType === "mouse") {
+            pausedRef.current = true;
+          }
+        }}
+        onPointerLeave={(event) => {
+          if (event.pointerType === "mouse") {
+            pausedRef.current = false;
+          }
+        }}
+        onTouchStart={() => {
+          pausedRef.current = true;
+        }}
+        onTouchEnd={() => {
+          pausedRef.current = false;
+        }}
+        onTouchCancel={() => {
+          pausedRef.current = false;
+        }}
       >
         {[0, 1].map((copy) => (
           <div
@@ -125,7 +131,10 @@ function Produtos() {
             {categories.map((item) => (
               <article className="category-card" key={item.title}>
                 <div className="category-image">
-                  <img src={item.image} alt={copy === 0 ? item.title : ""} />
+                  <img
+                    src={item.image}
+                    alt={copy === 0 ? item.title : ""}
+                  />
 
                   <span className="category-icon">
                     <Icon name={item.icon} size={25} />
@@ -134,9 +143,13 @@ function Produtos() {
 
                 <div className="category-info">
                   <h3>{item.title}</h3>
+
                   <p>{item.description}</p>
 
-                  <Link to="/contato" tabIndex={copy === 1 ? -1 : 0}>
+                  <Link
+                    to="/contato"
+                    tabIndex={copy === 1 ? -1 : 0}
+                  >
                     Solicitar informações
                     <Icon name="chevron" size={17} />
                   </Link>

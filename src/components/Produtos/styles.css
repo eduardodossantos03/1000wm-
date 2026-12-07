@@ -4,11 +4,19 @@
 .category-carousel {
   display: flex;
   width: 100%;
-  overflow: hidden;
+  overflow-x: auto;
+  overflow-y: hidden;
   gap: 0;
   padding: 10px 0 25px;
   scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x;
+  overscroll-behavior-x: contain;
   cursor: grab;
+}
+
+.category-carousel:active {
+  cursor: grabbing;
 }
 
 .category-carousel::-webkit-scrollbar {

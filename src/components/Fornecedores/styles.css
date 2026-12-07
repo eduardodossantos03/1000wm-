@@ -1,128 +1,77 @@
 
-/* ÁREA DO CARROSSEL */
-.supplier-marquee {
+.Fornecedores {
   width: 100%;
-  overflow: hidden;
-  position: relative;
-  padding: 25px 0 45px;
+  padding: 70px 5%;
   background: #ffffff;
-}
 
-/* FAIXA ANIMADA */
-.supplier-track {
   display: flex;
-  width: max-content;
-  animation: fornecedores-loop 35s linear infinite;
-  will-change: transform;
-}
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
 
-/* CADA SEQUÊNCIA DE LOGOTIPOS */
-.supplier-group {
-  flex-shrink: 0;
+  box-sizing: border-box;
 }
 
 /* LOGOTIPOS */
-.Fornecedores {
-  display: flex;
-  align-items: center;
-  flex-wrap: nowrap;
-  width: max-content;
-  gap: 25px;
-  padding: 10px 12px;
-  box-sizing: border-box;
-  background: #ffffff;
-}
 
-/* IMAGENS */
 .Fornecedores img {
-  display: block;
-  flex: 0 0 150px;
   width: 150px;
   height: 90px;
-  padding: 15px;
-  box-sizing: border-box;
+
   object-fit: contain;
   object-position: center;
+
+  padding: 15px;
+  box-sizing: border-box;
 
   background: #ffffff;
   border: 1px solid #e8edf2;
   border-radius: 12px;
 
-  opacity: 0.85;
-  transition: opacity 0.3s ease,
-              transform 0.3s ease,
-              box-shadow 0.3s ease,
-              border-color 0.3s ease;
+  opacity: 0.75;
+
+  transition: all 0.3s ease;
 }
 
-/* EFEITO DESKTOP */
+/* EFEITO AO PASSAR O MOUSE */
+
 .Fornecedores img:hover {
+  filter: grayscale(0%);
   opacity: 1;
+
   transform: translateY(-6px);
+
   border-color: #f5a623;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
-}
 
-/* ANIMAÇÃO INFINITA */
-@keyframes fornecedores-loop {
-  from {
-    transform: translateX(0);
-  }
-
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-/* PAUSA AO PASSAR O MOUSE NO COMPUTADOR */
-@media (hover: hover) and (pointer: fine) {
-  .supplier-marquee:hover .supplier-track {
-    animation-play-state: paused;
-  }
 }
 
 /* TABLETS */
-@media (max-width: 768px) {
-  .supplier-track {
-    animation-duration: 30s;
-  }
 
+@media (max-width: 768px) {
   .Fornecedores {
-    gap: 18px;
+    padding: 50px 4%;
+    gap: 20px;
   }
 
   .Fornecedores img {
-    flex-basis: 125px;
     width: 125px;
     height: 80px;
   }
 }
 
 /* CELULARES */
+
 @media (max-width: 480px) {
-  .supplier-marquee {
-    padding: 15px 0 35px;
-  }
-
-  .supplier-track {
-    animation-duration: 25s;
-  }
-
   .Fornecedores {
+    padding: 40px 15px;
     gap: 12px;
   }
 
   .Fornecedores img {
-    flex-basis: 115px;
-    width: 115px;
-    height: 75px;
-    padding: 10px;
-  }
-}
-
-/* ACESSIBILIDADE */
-@media (prefers-reduced-motion: reduce) {
-  .supplier-track {
-    animation: none;
+    width: calc(50% - 10px);
+    height: 85px;
+    padding: 12px;
   }
 }
