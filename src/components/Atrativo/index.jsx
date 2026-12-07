@@ -1,6 +1,7 @@
    
 import Icon from "../Icons/Icons";
 import "./styles.css";
+import { Link } from "react-router-dom";
 
 
 function Atrativo() {
@@ -15,10 +16,10 @@ function Atrativo() {
             </h2>
           </div>
 
-          <a href="#contato" className="btn-primary">
+          <Link to="/contato" className="btn-primary">
             Fale com nossa equipe 
             <Icon name="arrow" size={18} />
-          </a>
+          </Link>
         </div>
       </section>
     

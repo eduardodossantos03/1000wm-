@@ -2,7 +2,7 @@ import Icon from "../Icons/Icons";
 import "../Footer/styles.css"
 import { Link } from "react-router-dom";
 
-const phone = "551125281266";
+const phone = "5511997246058";
 const email = "contato@1000wm.com.br";
 
 function Footer() {
@@ -19,7 +19,6 @@ function Footer() {
 
               <span className="brand-text">
                 <strong>1000 WATTS</strong>
-                <small>MATERIAIS ELÉTRICOS</small>
               </span>
             </a>
 
