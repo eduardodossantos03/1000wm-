@@ -13,7 +13,41 @@ const icons = {
   mail: <><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 7L2 7" /></>,
   map: <><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2" /></>,
   clock: <><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></>,
-  chevron: <path d="m9 18 6-6-6-6" />
+  chevron: <path d="m9 18 6-6-6-6" />,
+  plug: (
+  <>
+    <path d="M12 22v-5" />
+    <path d="M9 8V2" />
+    <path d="M15 8V2" />
+    <path d="M6 8h12v4a6 6 0 0 1-12 0V8Z" />
+  </>
+),
+
+"panels-top-left": (
+  <>
+    <rect x="3" y="3" width="18" height="18" rx="2" />
+    <path d="M3 9h18M9 21V9" />
+  </>
+),
+
+connector: (
+  <>
+    <path d="M8 7V3m8 4V3" />
+    <path d="M6 7h12v5a6 6 0 0 1-12 0V7Z" />
+    <path d="M12 18v3m-3 0h6" />
+  </>
+),
+
+reflector: (
+  <>
+    <path d="M8 3h8l3 11H5L8 3Z" />
+    <path d="M8 14v3h8v-3" />
+    <path d="M12 17v4" />
+    <path d="M9 21h6" />
+    <path d="m3 5-2-2m20 2 2-2M12 1v2" />
+  </>
+),
+
 };
 
 export default function Icons({

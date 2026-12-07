@@ -1,7 +1,8 @@
 
 import Icon from "../Icons/Icons";
-import { Link } from "react-router-dom";
+import { href, Link } from "react-router-dom";
 import "./styles.css";
+
 
 const categories = [
   {
@@ -64,9 +65,16 @@ const categories = [
     title: "Refletores, Painéis e Plafons LED",
     description:
       "Soluções em iluminação LED para ambientes residenciais e comerciais.",
-    icon: "plug",
+    icon: "reflector",
     image:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR6aPlVUxgg6c8fhcXJExiDGyC7XO0ZCidN3P5NIutXA&s=10",
+  },
+  {
+    title: "Conectores",
+    description:
+      "Conectores e acessórios para instalações elétricas seguras e eficientes.",
+    icon: "connector",
+    image: "/imagens/cn3.png",
   },
 ];
 

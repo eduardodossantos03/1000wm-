@@ -1,7 +1,7 @@
+
 import Icon from "../Icons/Icons";
 import "./styles.css";
 import { Link } from "react-router-dom";
-
 
 function Hero() {
   return (
@@ -25,12 +25,11 @@ function Hero() {
           especializado.
         </p>
 
-
         <div className="hero-actions">
-          <Link to="/produtos" className="btn-primary">
+          <a href="#categorias" className="btn-primary">
             Conheça nossos produtos
             <Icon name="arrow" size={18} />
-          </Link>
+          </a>
 
           <Link to="/sobre" className="btn-outline">
             Conheça a 1000 Watts
@@ -57,6 +56,5 @@ function Hero() {
     </section>
   );
 }
-
 
 export default Hero;
