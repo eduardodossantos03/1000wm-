@@ -33,7 +33,7 @@
 
             <Link to="/">Início </Link>
             <Link to="/sobre">Sobre nós</Link>
-            <Link to="/produtos">Produtos</Link>
+            <Link to="/fornecedores">Fornecedores</Link>
 
             <Link to="/contato" className="nav-button" onClick={closeMenu}>
               Fale conosco <Icon name="arrow" size={16} />

@@ -12,10 +12,11 @@ import { AnimatePresence, motion } from "framer-motion";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
+import Fornecedores from "./pages/Fornecedores";
+
 
 import Home from "./pages/Home";
 import Sobre from "./pages/Sobre";
-import PaginaProdutos from "./pages/Produtos";
 import Contato from "./pages/Contatos";
 
 import "./App.css";
@@ -63,7 +64,7 @@ function App() {
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
           <Route path="sobre" element={<Sobre />} />
-          <Route path="produtos" element={<PaginaProdutos />} />
+          <Route path="/fornecedores" element={<Fornecedores />} />
           <Route path="contato" element={<Contato />} />
         </Route>
       </Routes>

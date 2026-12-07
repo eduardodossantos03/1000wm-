@@ -8,7 +8,7 @@ function SobreNos() {
       <div className="container about-grid">
         <div className="about-image">
           <img
-            src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=85"
+            src="https://images.ecycle.com.br/wp-content/uploads/2021/01/28144256/pexels-pixabay-159397.jpg.webp"
             alt="Profissional trabalhando com materiais elétricos"
           />
 
@@ -41,6 +41,8 @@ function SobreNos() {
             Atendemos clientes dos segmentos industrial,
             comercial, residencial e profissionais instaladores.
           </p>
+
+          
 
           <Link to="/contato" className="text-link">
             Entre em contato

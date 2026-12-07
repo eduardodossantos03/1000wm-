@@ -3,7 +3,6 @@ import Beneficio from "../../components/Beneficios";
 import SobreNos from "../../components/SobreNos";
 import Diferenciais from "../../components/Diferenciais";
 import Produtos from "../../components/Produtos";
-import Fornecedores from "../../components/Fornecedores";
 import Atrativo from "../../components/Atrativo";
 
 function Home() {
@@ -13,8 +12,6 @@ function Home() {
       <SobreNos />
       <Diferenciais />
       <Produtos />
-      <Beneficio />
-      <Fornecedores />
       <Atrativo />
     </>
   );

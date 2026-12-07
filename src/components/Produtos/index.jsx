@@ -1,90 +1,76 @@
 
-import { useEffect, useRef } from "react";
 import Icon from "../Icons/Icons";
-import "./styles.css";
 import { Link } from "react-router-dom";
+import "./styles.css";
 
 const categories = [
   {
-    title: "Automação",
-    description: "Soluções para automação industrial e comercial.",
+    title: "Eletrodutos",
+    description:
+      "Eletrodutos galvanizados, PVC, corrugados e acessórios em geral.",
     icon: "cpu",
-    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=85"
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXmMXYVfcRgMVuXZVOq9NrnVUlWrBl4JnuvgZU_hhLFw&s=10",
   },
   {
-    title: "Fios e cabos",
-    description: "Variedade de fios e cabos para diferentes aplicações.",
+    title: "Fios e Cabos",
+    description:
+      "Ampla variedade de fios e cabos para instalações elétricas.",
     icon: "cable",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=85"
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuA6LTuKXfL5ZgmzraMMk2HtaoMButCKce-ozl4S-aWQ&s=10",
   },
   {
-    title: "Eletrodutos e eletrocalhas",
-    description: "Infraestrutura e organização para instalações elétricas.",
+    title: "Eletrocalhas",
+    description:
+      "Soluções para infraestrutura, distribuição e organização elétrica.",
     icon: "wrench",
-    image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=85"
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8f6aa5TXigyont9HtItSHOO04RHTILQtp7A0BIRY33g&s=10",
   },
   {
     title: "SPDA",
-    description: "Materiais para proteção contra descargas atmosféricas.",
+    description:
+      "Materiais e acessórios para sistemas de proteção contra descargas atmosféricas.",
     icon: "shield",
-    image: "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=800&q=85"
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdIRgyXS3e6N4w29C1ePKI5RLCima7boHCpuVHL4AUQw&s=10",
   },
   {
     title: "Iluminação",
-    description: "Produtos para projetos de iluminação residencial e comercial.",
+    description:
+      "Produtos para projetos de iluminação residencial, comercial e industrial.",
     icon: "light",
-    image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=85"
-  }
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP-PWAVUSuTM8yoixdzlIcOo15wNXUXLSMXYaOFrTipQ&s=10",
+  },
+  {
+    title: "Disjuntores",
+    description:
+      "Dispositivos de proteção e segurança para instalações elétricas.",
+    icon: "zap",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf6Yt2LKezSWUyAREPODApYoQBH-VyV-tTMnpvBsvdoA&s=10",
+  },
+  {
+    title: "Quadros Elétricos",
+    description:
+      "Soluções para distribuição, proteção e controle de energia elétrica.",
+    icon: "panels-top-left",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9TBJn1SUYmtX_-ZTf9YCHKD5hPjmVPQoTybVOwEr0ZQ&s=10",
+  },
+  {
+    title: "Refletores, Painéis e Plafons LED",
+    description:
+      "Soluções em iluminação LED para ambientes residenciais e comerciais.",
+    icon: "plug",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR6aPlVUxgg6c8fhcXJExiDGyC7XO0ZCidN3P5NIutXA&s=10",
+  },
 ];
 
 function Produtos() {
-  const carouselRef = useRef(null);
-  const pausedRef = useRef(false);
-
-
-useEffect(() => {
-  const carousel = carouselRef.current;
-  if (!carousel) return;
-
-  let animationFrame;
-  let previousTime = 0;
-
-  const speed = 40; // Velocidade em pixels por segundo
-
-  function animate(time) {
-    if (!previousTime) previousTime = time;
-
-    const delta = Math.min((time - previousTime) / 1000, 0.05);
-    previousTime = time;
-
-    const firstTrack = carousel.querySelector(".category-track");
-
-    if (firstTrack && !pausedRef.current) {
-      // Largura real do primeiro grupo, incluindo espaçamentos
-      const loopWidth = firstTrack.getBoundingClientRect().width;
-
-      if (loopWidth > 0) {
-        const nextPosition = carousel.scrollLeft + speed * delta;
-
-        // Ao terminar o primeiro grupo, volta ao início
-        // preservando o deslocamento excedente
-        carousel.scrollLeft = nextPosition >= loopWidth
-          ? nextPosition % loopWidth
-          : nextPosition;
-      }
-    }
-
-    animationFrame = requestAnimationFrame(animate);
-  }
-
-  animationFrame = requestAnimationFrame(animate);
-
-  return () => {
-    cancelAnimationFrame(animationFrame);
-  };
-}, []);
-
-
   return (
     <section className="categories section" id="categorias">
       <div className="container">
@@ -95,70 +81,35 @@ useEffect(() => {
 
           <p>
             Encontre uma linha completa de materiais elétricos,
-            máquinas e equipamentos para diferentes necessidades.
+            máquinas e equipamentos para atender às necessidades
+            dos seus projetos.
           </p>
         </div>
-      </div>
 
-      <div
-        className="category-carousel"
-        ref={carouselRef}
-        onPointerEnter={(event) => {
-          if (event.pointerType === "mouse") {
-            pausedRef.current = true;
-          }
-        }}
-        onPointerLeave={(event) => {
-          if (event.pointerType === "mouse") {
-            pausedRef.current = false;
-          }
-        }}
-        onTouchStart={() => {
-          pausedRef.current = true;
-        }}
-        onTouchEnd={() => {
-          pausedRef.current = false;
-        }}
-        onTouchCancel={() => {
-          pausedRef.current = false;
-        }}
-      >
-        {[0, 1].map((copy) => (
-          <div
-            className="category-track"
-            key={copy}
-            aria-hidden={copy === 1}
-          >
-            {categories.map((item) => (
-              <article className="category-card" key={item.title}>
-                <div className="category-image">
-                  <img
-                    src={item.image}
-                    alt={copy === 0 ? item.title : ""}
-                  />
+        <div className="categories-grid">
+          {categories.map((item) => (
+            <article className="category-card" key={item.title}>
+              <div className="category-image">
+                <img src={item.image} alt={item.title} loading="lazy" />
 
-                  <span className="category-icon">
-                    <Icon name={item.icon} size={25} />
-                  </span>
-                </div>
+                <span className="category-icon">
+                  <Icon name={item.icon} size={25} />
+                </span>
+              </div>
 
-                <div className="category-info">
-                  <h3>{item.title}</h3>
+              <div className="category-info">
+                <h3>{item.title}</h3>
 
-                  <p>{item.description}</p>
+                <p>{item.description}</p>
 
-                  <Link
-                    to="/contato"
-                    tabIndex={copy === 1 ? -1 : 0}
-                  >
-                    Solicitar informações
-                    <Icon name="chevron" size={17} />
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
-        ))}
+                <Link to="/contato">
+                  Solicitar informações
+                  <Icon name="chevron" size={17} />
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   );

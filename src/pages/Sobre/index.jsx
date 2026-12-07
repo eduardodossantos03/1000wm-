@@ -1,6 +1,7 @@
 
 import { Link } from "react-router-dom";
 import "./styles.css";
+import Beneficio from "../../components/Beneficios";
 
 const valores = [
   {
@@ -62,7 +63,7 @@ function Sobre() {
       <section className="sobre-historia">
         <div className="sobre-historia-image">
           <img
-            src="https://static.wixstatic.com/media/85065f_b6947e1dd75c4a3d9cbfe7921be03b99~mv2.jpg/v1/fill/w_607,h_653,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/85065f_b6947e1dd75c4a3d9cbfe7921be03b99~mv2.jpg"
+            src="https://media.istockphoto.com/id/1398110209/pt/foto/high-voltage-power-line-in-a-field-at-sunset.jpg?s=612x612&w=0&k=20&c=D6_dGKPmxYdbmbeqJDEEPJLzB6TwLDNXkjPJe5HFE7s="
             alt="Profissional realizando manutenção elétrica"
           />
           <div className="sobre-image-label">
@@ -106,6 +107,8 @@ function Sobre() {
         </div>
       </section>
 
+      <Beneficio/>
+
       {/* EXPERIÊNCIA */}
       <section className="sobre-experiencia">
         <div>
@@ -123,49 +126,12 @@ function Sobre() {
 
         <div className="sobre-experiencia-image">
           <img
-            src="https://static.wixstatic.com/media/85065f_32544ad530984923a5630a6408ad746e~mv2.jpg/v1/fill/w_624,h_426,al_c,lg_1,q_80,enc_avif,quality_auto/85065f_32544ad530984923a5630a6408ad746e~mv2.jpg"
+            src="https://loja.br.abb.com/media/mageplaza/blog/post/v/i/vista-panoramica-de-subestacao-de-energia-com-horizonte-ao-fundo.jpg"
             alt="Equipe e ambiente da 1000 Watts"
           />
         </div>
       </section>
 
-      {/* MISSÃO E VISÃO */}
-      <section className="sobre-proposito">
-        <div className="sobre-section-heading">
-          <span className="sobre-tag">NOSSO PROPÓSITO</span>
-          <h2>
-            O que nos move
-            <span> todos os dias.</span>
-          </h2>
-          <p>
-            Nossos princípios orientam cada decisão e cada
-            relacionamento construído ao longo da nossa trajetória.
-          </p>
-        </div>
-
-        <div className="sobre-proposito-grid">
-          <article className="sobre-proposito-card">
-            <span className="sobre-card-number">01</span>
-            <h3>Missão</h3>
-            <p>
-              Fornecer atendimento especializado, buscando
-              soluções inteligentes e levando qualidade e
-              credibilidade de acordo com a necessidade
-              dos nossos clientes.
-            </p>
-          </article>
-
-          <article className="sobre-proposito-card">
-            <span className="sobre-card-number">02</span>
-            <h3>Visão</h3>
-            <p>
-              Ser uma empresa referência que soluciona
-              problemas e proporciona satisfação aos clientes,
-              construindo relações duradouras e de confiança.
-            </p>
-          </article>
-        </div>
-      </section>
 
       {/* VALORES */}
       <section className="sobre-valores">

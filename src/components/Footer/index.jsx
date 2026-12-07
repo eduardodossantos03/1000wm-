@@ -32,7 +32,7 @@ function Footer() {
             <h4>Navegação</h4>
             <Link to="/">Início </Link>
             <Link to="/sobre">Sobre nós</Link>
-            <Link to="/produtos">Produtos</Link>
+            <Link to="/fornecedores">Fornecedores</Link>
             <Link to="/contato">Contatos</Link>
           </div>
 

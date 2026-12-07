@@ -219,3 +219,22 @@ button, input, textarea {
     font-size: 25px;
   }
 }
+
+
+* {
+  font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2, h3 {
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+p {
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+button, a {
+  font-weight: 700;
+}

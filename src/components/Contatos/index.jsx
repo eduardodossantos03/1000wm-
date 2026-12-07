@@ -76,7 +76,7 @@ function Contatos() {
             <span><Icon name="mail" /></span>
             <div>
               <small>E-ail</small>
-              <p>erica@1000wm.com.br</p>
+              <p>Contato@1000wm.com.br</p>
             </div>
           </div>
 
