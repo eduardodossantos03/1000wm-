@@ -122,9 +122,11 @@
 
 /* GRADE DE FORNECEDORES */
 
+/* GRADE DE FORNECEDORES */
+
 .suppliers-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 22px;
   width: 100%;
 }
@@ -193,9 +195,10 @@
   line-height: 1.8;
 }
 
+
 /* RESPONSIVIDADE */
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .suppliers-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -243,3 +246,4 @@
     gap: 10px;
   }
 }
+
