@@ -1,54 +1,73 @@
-import Header from "./components/Header/index.jsx";
-import SobreNos from "./components/SobreNos/index.jsx";
-import Produtos from "./components/Produtos/index.jsx";
-import Fornecedores from "./components/Fornecedores/index.jsx";
-import Contatos from "./components/Contatos/index.jsx";
-import Footer from "./components/Footer/index.jsx";
-import Diferenciais from "./components/Diferenciais/index.jsx";
-import Hero from "./components/Hero/index.jsx";
-import Beneficio from "./components/Beneficios/index.jsx";
-import Atrativo from "./components/Atrativo/index.jsx";
+
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Outlet,
+  useLocation,
+} from "react-router-dom";
+
+import { AnimatePresence, motion } from "framer-motion";
+
+import Header from "./components/Header";
+import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
+
+import Home from "./pages/Home";
+import Sobre from "./pages/Sobre";
+import PaginaProdutos from "./pages/Produtos";
+import Contato from "./pages/Contatos";
 
 import "./App.css";
 
-function App() {
+function TransicaoPagina() {
+  const location = useLocation();
+
+  return (
+    <AnimatePresence mode="wait" initial={false}>
+      <motion.div
+        key={location.pathname}
+        initial={{ opacity: 0, y: 15 }}
+        animate={{ opacity: 1, y: 0 }}
+        exit={{ opacity: 0, y: -10 }}
+        transition={{
+          duration: 0.35,
+          ease: "easeInOut",
+        }}
+      >
+        <Outlet />
+      </motion.div>
+    </AnimatePresence>
+  );
+}
+
+function Layout() {
   return (
     <>
-      {/* Header */}
       <Header />
 
-      {/* main */}
       <main>
-      
-        {/* HERO */}
-        <Hero />
-
-        {/* COMPONENTE SOBRE */}
-        <SobreNos />
-
-        {/* BENEFÍCIOS */}
-        <Beneficio />
-
-        {/* COMPONENTE PRODUTOS */}
-        <Produtos />
-
-        {/* DIFERENCIAIS */}
-        <Diferenciais/>
-
-        {/* COMPONENTE FORNECEDORES */}
-        <Fornecedores />
-
-        {/* COMPONENTE FORNECEDORES */}
-        <Atrativo />        
-
-        {/* COMPONENTE CONTATOS */}
-        <Contatos />
- 
+        <TransicaoPagina />
       </main>
 
-      {/* COMPONENTE FOOTER */}
       <Footer />
     </>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+    <ScrollToTop />
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="sobre" element={<Sobre />} />
+          <Route path="produtos" element={<PaginaProdutos />} />
+          <Route path="contato" element={<Contato />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   );
 }
 

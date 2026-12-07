@@ -1,0 +1,361 @@
+
+.sobre-page {
+  width: 100%;
+  overflow: hidden;
+  color: #172033;
+  background: #fff;
+}
+
+.sobre-page * {
+  box-sizing: border-box;
+}
+
+.sobre-tag {
+  display: inline-block;
+  color: #e6a000;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+/* HERO */
+
+.sobre-hero {
+  min-height: 510px;
+  display: flex;
+  align-items: center;
+  padding: 90px 9%;
+  background:
+    linear-gradient(90deg, rgba(8, 18, 35, .96), rgba(8, 18, 35, .75)),
+    url("https://static.wixstatic.com/media/85065f_b6947e1dd75c4a3d9cbfe7921be03b99~mv2.jpg/v1/fill/w_607,h_653,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/85065f_b6947e1dd75c4a3d9cbfe7921be03b99~mv2.jpg")
+    center 45% / cover;
+}
+
+.sobre-hero-content {
+  max-width: 720px;
+}
+
+.sobre-hero h1 {
+  color: #fff;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.12;
+  margin: 0 0 24px;
+  font-weight: 800;
+}
+
+.sobre-hero h1 span,
+.sobre-hero .sobre-tag {
+  color: #f0ad19;
+}
+
+.sobre-hero p {
+  color: #d4dbe5;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 570px;
+  margin-bottom: 32px;
+}
+
+.sobre-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 27px;
+  background: #eda914;
+  color: #111827;
+  text-decoration: none;
+  font-weight: 800;
+  border-radius: 5px;
+  transition: .3s;
+}
+
+.sobre-button:hover {
+  background: #ffc547;
+  transform: translateY(-3px);
+}
+
+/* HISTÓRIA */
+
+.sobre-historia {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 75px;
+  align-items: center;
+  padding: 110px 9%;
+}
+
+.sobre-historia-image {
+  position: relative;
+}
+
+.sobre-historia-image img {
+  width: 100%;
+  height: 510px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.sobre-image-label {
+  position: absolute;
+  bottom: 25px;
+  right: -20px;
+  background: #eda914;
+  color: #142033;
+  padding: 22px 28px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+}
+
+.sobre-image-label strong {
+  font-size: 42px;
+  line-height: 1;
+}
+
+.sobre-image-label span {
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.sobre-historia-content h2,
+.sobre-experiencia h2,
+.sobre-section-heading h2 {
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  color: #142033;
+  margin: 0 0 25px;
+}
+
+.sobre-historia-content h2 span,
+.sobre-experiencia h2 span,
+.sobre-section-heading h2 span {
+  color: #d99a08;
+}
+
+.sobre-historia-content p,
+.sobre-experiencia p,
+.sobre-section-heading p {
+  color: #687386;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.sobre-destaque {
+  display: block;
+  margin-top: 28px;
+  color: #142033;
+  font-size: 19px;
+}
+
+/* EXPERIÊNCIA */
+
+.sobre-experiencia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+  padding: 85px 9%;
+  background: #f5f6f8;
+}
+
+.sobre-experiencia-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+/* PROPÓSITO */
+
+.sobre-proposito {
+  padding: 105px 9%;
+}
+
+.sobre-section-heading {
+  max-width: 650px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.sobre-proposito-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.sobre-proposito-card {
+  padding: 42px;
+  background: #f5f6f8;
+  border-radius: 8px;
+  border-bottom: 4px solid #eda914;
+}
+
+.sobre-card-number {
+  color: #d99a08;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.sobre-proposito-card h3 {
+  color: #142033;
+  font-size: 27px;
+  margin: 18px 0;
+}
+
+.sobre-proposito-card p {
+  color: #687386;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* VALORES */
+
+.sobre-valores {
+  padding: 100px 9%;
+  background: #101d32;
+}
+
+.sobre-valores .sobre-section-heading h2 {
+  color: #fff;
+}
+
+.sobre-valores .sobre-section-heading p {
+  color: #b6c0cf;
+}
+
+.sobre-valores-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.sobre-valor-card {
+  padding: 30px 24px;
+  border: 1px solid rgba(255, 255, 255, .13);
+  border-radius: 7px;
+  transition: .3s;
+}
+
+.sobre-valor-card:hover {
+  transform: translateY(-6px);
+  border-color: #eda914;
+}
+
+.sobre-valor-card span {
+  color: #eda914;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.sobre-valor-card h3 {
+  color: #fff;
+  font-size: 20px;
+  margin: 22px 0 12px;
+}
+
+.sobre-valor-card p {
+  color: #b6c0cf;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* CTA */
+
+.sobre-cta {
+  text-align: center;
+  padding: 100px 20px;
+  background: #f5f6f8;
+}
+
+.sobre-cta h2 {
+  color: #142033;
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.15;
+  margin: 0 0 20px;
+}
+
+.sobre-cta p {
+  color: #687386;
+  line-height: 1.8;
+  max-width: 550px;
+  margin: 0 auto 30px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+  .sobre-historia,
+  .sobre-experiencia {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding: 75px 7%;
+  }
+
+  .sobre-valores-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sobre-historia-image img {
+    height: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sobre-hero {
+    min-height: 530px;
+    padding: 75px 7%;
+    background-position: center;
+  }
+
+  .sobre-hero h1 {
+    font-size: 36px;
+  }
+
+  .sobre-hero p {
+    font-size: 14px;
+  }
+
+  .sobre-historia,
+  .sobre-experiencia {
+    padding: 65px 7%;
+  }
+
+  .sobre-historia-image img {
+    height: 350px;
+  }
+
+  .sobre-image-label {
+    right: -5px;
+    bottom: 15px;
+    padding: 17px 20px;
+  }
+
+  .sobre-proposito,
+  .sobre-valores {
+    padding: 75px 7%;
+  }
+
+  .sobre-proposito-grid,
+  .sobre-valores-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sobre-proposito-card {
+    padding: 30px;
+  }
+
+  .sobre-experiencia-image img {
+    height: 260px;
+  }
+
+  .sobre-cta {
+    padding: 75px 7%;
+  }
+}

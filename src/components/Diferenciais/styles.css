@@ -1,0 +1,46 @@
+/* DIFFERENTIALS */
+
+.differentials {
+  background: var(--navy);
+  color: white;
+}
+
+.light-heading h2 {
+  color: white;
+}
+
+.differential-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.differential-grid article {
+  padding: 20px 5px;
+}
+
+.differential-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  background: rgba(245,201,40,.12);
+  color: var(--yellow);
+  border-radius: 8px;
+}
+
+.differential-icon svg {
+  width: 27px;
+  height: 27px;
+}
+
+.differential-grid h3 {
+  font-size: 19px;
+  margin: 22px 0 10px;
+}
+
+.differential-grid p {
+  color: #b8c3d1;
+  font-size: 13px;
+  line-height: 1.8;
+}

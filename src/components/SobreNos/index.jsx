@@ -1,5 +1,6 @@
 import Icon from "../Icons/Icons";
 import "../SobreNos/styles.css"
+import { Link } from "react-router-dom";
 
 function SobreNos() {
   return (
@@ -41,10 +42,10 @@ function SobreNos() {
             comercial, residencial e profissionais instaladores.
           </p>
 
-          <a href="#contato" className="text-link">
+          <Link to="/contato" className="text-link">
             Entre em contato
             <Icon name="arrow" size={18} />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

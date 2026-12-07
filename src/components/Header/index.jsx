@@ -1,6 +1,7 @@
   import { useState } from "react";
   import Icon from "../Icons/Icons";
   import "./styles.css";
+  import { Link } from "react-router-dom";
 
   function Header() {
     const [menuOpen, setMenuOpen] = useState(false);
@@ -29,14 +30,14 @@
           </button>
 
           <nav className={menuOpen ? "nav-links active" : "nav-links"}>
-            <a href="#inicio" onClick={closeMenu}>Início</a>
-            <a href="#sobre" onClick={closeMenu}>Sobre nós</a>
-            <a href="#categorias" onClick={closeMenu}>Produtos</a>
-            <a href="#fornecedores" onClick={closeMenu}>Fornecedores</a>
 
-            <a href="#contato" className="nav-button" onClick={closeMenu}>
+            <Link to="/">Início </Link>
+            <Link to="/sobre">Sobre nós</Link>
+            <Link to="/produtos">Produtos</Link>
+
+            <Link to="/contato" className="nav-button" onClick={closeMenu}>
               Fale conosco <Icon name="arrow" size={16} />
-            </a>
+            </Link>
           </nav>
         </div>
       </header>

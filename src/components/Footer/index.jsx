@@ -1,5 +1,6 @@
 import Icon from "../Icons/Icons";
 import "../Footer/styles.css"
+import { Link } from "react-router-dom";
 
 const phone = "551125281266";
 const email = "contato@1000wm.com.br";
@@ -30,11 +31,10 @@ function Footer() {
 
           <div>
             <h4>Navegação</h4>
-            <a href="#inicio">Início</a>
-            <a href="#sobre">Sobre nós</a>
-            <a href="#categorias">Produtos</a>
-            <a href="#fornecedores">Fornecedores</a>
-            <a href="#contato">Contato</a>
+            <Link to="/">Início </Link>
+            <Link to="/sobre">Sobre nós</Link>
+            <Link to="/produtos">Produtos</Link>
+            <Link to="/contato">Contatos</Link>
           </div>
 
           <div>

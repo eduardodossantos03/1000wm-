@@ -11,7 +11,7 @@ function Atrativo() {
             <span>1000 WATTS • MATERIAIS ELÉTRICOS</span>
 
             <h2>
-              Pra economizar, é preciso estar com os melhores.
+              Para economizar, é preciso estar com os melhores.
             </h2>
           </div>
 

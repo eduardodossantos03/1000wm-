@@ -2,6 +2,7 @@
 import { useEffect, useRef } from "react";
 import Icon from "../Icons/Icons";
 import "./styles.css";
+import { Link } from "react-router-dom";
 
 const categories = [
   {
@@ -135,10 +136,10 @@ function Produtos() {
                   <h3>{item.title}</h3>
                   <p>{item.description}</p>
 
-                  <a href="#contato" tabIndex={copy === 1 ? -1 : 0}>
+                  <Link to="/contato" tabIndex={copy === 1 ? -1 : 0}>
                     Solicitar informações
                     <Icon name="chevron" size={17} />
-                  </a>
+                  </Link>
                 </div>
               </article>
             ))}
