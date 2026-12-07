@@ -62,7 +62,8 @@
   font-size: 13px;
 }
 
-.footer-grid a:hover {
+
+.footer-grid a {
   color: var(--yellow);
 }
 

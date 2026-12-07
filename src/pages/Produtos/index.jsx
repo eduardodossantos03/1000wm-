@@ -186,7 +186,7 @@ function Produtos() {
           </h2>
 
           <p>
-            Com mais de 30 anos de experiência, oferecemos
+            Com mais de 10 anos de experiência, oferecemos
             um portfólio completo e trabalhamos em parceria
             com os principais fornecedores do mercado.
             Nossa equipe está preparada para ajudar você
@@ -199,7 +199,7 @@ function Produtos() {
         </div>
 
         <div className="produtos-diferencial-info">
-          <strong>30+</strong>
+          <strong>10+</strong>
           <span>anos de experiência</span>
           <div className="produtos-info-line" />
           <p>

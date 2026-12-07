@@ -23,7 +23,7 @@ function Diferenciais() {
             </div>
             <h3>Experiência</h3>
             <p>
-              Mais de 30 anos de atuação no mercado de materiais elétricos.
+              Mais de 10 anos de atuação no mercado de materiais elétricos.
             </p>
           </article>
 

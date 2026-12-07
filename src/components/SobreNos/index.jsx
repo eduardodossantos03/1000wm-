@@ -13,7 +13,7 @@ function SobreNos() {
           />
 
           <div className="experience-card">
-            <strong>30+</strong>
+            <strong>10+</strong>
             <span>anos de história</span>
           </div>
         </div>
@@ -31,7 +31,7 @@ function SobreNos() {
           </p>
 
           <p>
-            Com mais de 30 anos de experiência, trabalhamos
+            Com mais de 10 anos de experiência, trabalhamos
             em parceria com os principais fornecedores do
             mercado, oferecendo uma ampla linha de produtos
             e atendimento personalizado.

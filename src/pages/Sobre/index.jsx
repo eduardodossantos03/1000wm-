@@ -47,7 +47,7 @@ function Sobre() {
           </h1>
 
           <p>
-            Mais de 30 anos oferecendo soluções em materiais
+            Mais de 10 anos oferecendo soluções em materiais
             elétricos com qualidade, conhecimento e atendimento
             especializado.
           </p>
@@ -66,7 +66,7 @@ function Sobre() {
             alt="Profissional realizando manutenção elétrica"
           />
           <div className="sobre-image-label">
-            <strong>30+</strong>
+            <strong>10+</strong>
             <span>anos de experiência</span>
           </div>
         </div>
@@ -88,7 +88,7 @@ function Sobre() {
           </p>
 
           <p>
-            Com mais de 30 anos de experiência, contamos com um
+            Com mais de 10 anos de experiência, contamos com um
             portfólio completo de produtos e parcerias com os
             principais fornecedores do mercado.
           </p>

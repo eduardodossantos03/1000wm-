@@ -20,7 +20,7 @@ function Hero() {
         </h1>
 
         <p>
-          Há mais de 30 anos oferecendo soluções em materiais
+          Há mais de 10 anos oferecendo soluções em materiais
           elétricos com qualidade, conhecimento e atendimento
           especializado.
         </p>
@@ -39,7 +39,7 @@ function Hero() {
 
         <div className="hero-stats">
           <div>
-            <strong>30+</strong>
+            <strong>10+</strong>
             <span>Anos de experiência</span>
           </div>
 

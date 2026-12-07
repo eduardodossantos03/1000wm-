@@ -25,7 +25,7 @@ function Footer() {
 
             <p>
               Uma experiência única e exclusiva em materiais elétricos.
-              Qualidade, conhecimento e confiança há mais de 30 anos.
+              Qualidade, conhecimento e confiança há mais de 10 anos.
             </p>
           </div>
 
@@ -47,7 +47,7 @@ function Footer() {
 
           <div>
             <h4>Entrega e retirada</h4>
-            <p>Rua dos Italianos, 574</p>
+            <p>Rua dos Italianos, 580</p>
             <p>Bom Retiro - São Paulo - SP</p>
             <p>Segunda a sexta: 8h15 às 18h</p>
           </div>
