@@ -29,7 +29,7 @@ function Fornecedores() {
 
       <section className="suppliers-hero">
         <div className="suppliers-hero-content">,
-            ""
+            
           <span className="section-label">
             NOSSA REDE DE PARCEIROS
           </span>
@@ -75,9 +75,6 @@ function Fornecedores() {
           </div>
 
           <div className="suppliers-grid">
-            {/* Primeiro logotipo: mantenha aqui o seu primeiro
-                <img> com a imagem original em base64. */}
-
             {logos.map((logo, index) => (
               <div className="supplier-logo-box" key={index}>
                 <img

@@ -10,28 +10,19 @@
 /* HERO */
 
 .suppliers-hero {
-  min-height: 430px;
+  min-height: 500px;
   display: flex;
   align-items: center;
   padding: 85px 8%;
   background: #101d32;
   position: relative;
   overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(8, 18, 35, .96), rgba(8, 18, 35, .75)),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkCkQr7twjZ--YSkDesz0UcTDPJL-i2F7tNJoqjI0d8w&s=10")
+    center 45% / cover;
 }
 
-.suppliers-hero::after {
-  content: "";
-  position: absolute;
-  width: 430px;
-  height: 430px;
-  border: 1px solid rgba(245, 201, 40, 0.2);
-  border-radius: 50%;
-  right: -100px;
-  top: -80px;
-  box-shadow:
-    0 0 0 45px rgba(245, 201, 40, 0.025),
-    0 0 0 90px rgba(245, 201, 40, 0.025);
-}
 
 .suppliers-hero-content {
   max-width: 760px;
