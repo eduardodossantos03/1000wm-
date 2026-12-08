@@ -11,7 +11,7 @@ const categories = [
       "Eletrodutos galvanizados, PVC, corrugados e acessórios em geral.",
     icon: "cpu",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXmMXYVfcRgMVuXZVOq9NrnVUlWrBl4JnuvgZU_hhLFw&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMykSPgjWYIwxIGY4w-s0kbVU0O1E3pqr0AM2D6jt2nQ&s=10",
   },
   {
     title: "Fios e Cabos",
