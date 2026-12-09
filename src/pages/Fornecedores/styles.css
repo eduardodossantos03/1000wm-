@@ -82,7 +82,7 @@
 /* SEÇÃO DE LOGOTIPOS */
 
 .suppliers-list-section {
-  padding: 90px 5%;
+  padding: 90px 4%;
   background: #ffffff;
 }
 
@@ -117,7 +117,7 @@
 
 .suppliers-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 22px;
   width: 100%;
 }

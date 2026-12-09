@@ -19,7 +19,8 @@ function Fornecedores() {
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJI7mZ93U3UaGFxSCLg1keZrBOrmo6n_boKuYf6qaf9g&s=10",
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeo-ZM5085tO0XH2hKYCyUhWFWMVU6gT8ngdzDbwLnvw&s=10",
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmiquvrLfex0ny332oiuK7lR7KSOBvLphRIH4Cklz9&s=10",
-     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMV9VvGr22zeYRc64nOJpnF-nkmuZBDpPMDmIQFcUzIQ&s=10"   
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMV9VvGr22zeYRc64nOJpnF-nkmuZBDpPMDmIQFcUzIQ&s=10",  
+    "https://logospng.org/wp-content/uploads/tramontina.png",
     ];
 
   return (
